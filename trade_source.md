@@ -58,5 +58,10 @@
 情绪分析：评估市场情绪，包括投资者的恐慌和贪婪指数，以及市场对特定新闻的反应。
 资金管理：决定每笔交易愿意承担的风险比例，通常不超过总资金的一小部分。
 模拟交易：在实际投入资金前，通过模拟交易来测试你的策略。
-复盘和总结：交易结束后，回顾并分析每一笔交易的结果，从中学习并改进策略。
+复盘和总结：交易结束后，回顾并分析每一笔交易的结果，从中学习并改进策略。 
+
+价格行为学：https://www.youtube.com/playlist?list=PLWfRP99Ho4Pj7xWnDSIh0ufU_RgjQSBwe
+价格行为学理念：https://www.sohu.com/a/536550602_120607236
+价格行为学最钟爱10种理念：https://baijiahao.baidu.com/s?id=1800546996553018619&wfr=spider&for=pc
+python量化资源：https://blog.csdn.net/zk168_net/article/details/112668811?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-5-112668811-blog-105334611.235%5Ev43%5Epc_blog_bottom_relevance_base8&spm=1001.2101.3001.4242.4&utm_relevant_index=8
 
